@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-learning-cli"
+version = "0.1.0"
+description = "Minimal CLI for project structure analysis, file explanation, and feature mapping."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+project-agent = "project_agent.cli:main"
+
+[tool.setuptools]
+packages = ["project_agent"]
